@@ -1,0 +1,37 @@
+# Biblioteca científica — Aprendizaje activo potenciado por IA generativa V1.0
+**Proyecto Aprendizaje · Evidencia · Oportunidad** | 10 de diciembre de 2026
+**Autores del proyecto:** Ilse Capona, Ana Paula Janevich y Leonardo Parada.
+
+## Alcance y lectura crítica
+Revisión focalizada, no sistemática, de antecedentes próximos al ciclo E1–E4, con verificación de registros de revistas, repositorios y páginas institucionales. Los títulos y enlaces sirven para recuperar las fuentes. No equivale a lectura integral de todos los textos, evaluación formal del riesgo de sesgo ni prueba de originalidad. No se extrapolan resultados escolares a universidad ni resultados de terceros al proyecto. Los seis antecedentes de la p. 24 se seleccionaron por diversidad funcional y legibilidad, no por ranking de eficacia. La clasificación y vinculación E1–E4 es una interpretación del proyecto.
+
+## Matriz de antecedentes y límites
+| Referencia / acceso | Tipo y contexto | Relación con el proyecto | Límite y uso recomendado |
+|---|---|---|---|
+| Kestin et al. (2025), [Scientific Reports](https://doi.org/10.1038/s41598-025-97652-6) | Ensayo aleatorizado cruzado de tutoría IA frente a clase activa de Física universitaria; 194 estudiantes analizados. | Diseño de tutor, E1/E3 y evaluación de aprendizaje. | Compara modalidades, no su integración. Resultados de corto plazo; no autoriza sustituir toda docencia activa. |
+| Scholkmann, Schurer y Hviid (2025), [Journal of Problem Based Learning in Higher Education](https://doi.org/10.54337/ojs.jpblhe.v13i1.10033) | Experimento de diseño en un módulo ABP de Aalborg. | Integración pedagógica reflexiva de GenAI y colaboración (E3). | Evidencia contextual de diseño; no efecto causal general. |
+| Tang, Painho y Vorobeva (2026; online 2025), [Innovations in Education and Teaching International](https://doi.org/10.1080/14703297.2025.2523898) | Piloto de aula invertida con chatbots adaptados en educación superior. | Preparación previa y discusión presencial E1/E3. | Estudio exploratorio; no prueba causal ni evidencia de la arquitectura completa. |
+| ADAPT (2026), [artículo indexado en PubMed](https://pubmed.ncbi.nlm.nih.gov/42042851/) | Artículo metodológico: tutoría/remediación basada en evaluaciones de Inmunología PharmD. | Diagnóstico y apoyo adaptativo E1/E2. | Implementación de un sistema docente; distinguir factibilidad de eficacia. |
+| Cifuentes Catalán, O. A.-Q. (2025), [memoria USM](https://repositorio.usm.cl/handle/123456789/78208) | Asistente generativo de planificación y evaluación formativa alineada con resultados en informática. | Flujo de diseño asistido, revisión docente, rúbricas e indicadores de calidad. | Memoria, no ensayo de eficacia del ciclo E1–E4; consultar protocolo y resultados completos antes de comparar cuantitativamente. |
+| EEF/NFER (2024), [Teacher Choices Trial](https://www.nfer.ac.uk/publications/chatgpt-in-lesson-preparation-a-teacher-choices-trial) | Ensayo comparativo de preparación de clases de ciencias en secundaria. | Win–Win docente: tiempo y calidad con/sin IA. | 56,2 frente a 81,5 minutos semanales reportados; ahorro 25,3 min (aprox. 31%). No transferir magnitud a nuestra docencia universitaria. |
+| [GenAI chatbots + project task driven teaching (2025)](https://doi.org/10.1186/s12909-025-08324-y) | Estudio cuasiexperimental antes-después en Enfermería; tareas con chatbots y proyectos. | Secuencia antes/durante/después, E1–E4 y revisión de proyectos. | Sin grupo de comparación; no aislar efecto de IA. Distinguir autoeficacia/percepción de desempeño observado. |
+| Lin et al. (2026), [Mapping generative AI in higher education teaching and learning](https://doi.org/10.1186/s41239-026-00630-9) | Revisión de alcance de 394 estudios empíricos. | Alineamiento, instrumentos, gobernanza y agenda de investigación. | Mapeo de literatura, no estimación única de efecto ni prueba de novedad. |
+| [Transforming pedagogy with GenAI-supported formative assessment (2026)](https://doi.org/10.1111/bjet.70051) | Artículo sobre evaluación formativa y desafíos de formación docente. | Juicio profesional, alfabetización IA, evaluación híbrida. | Marco de reflexión; no atribuir un efecto experimental. |
+| Bastani et al. (2025), [PNAS](https://doi.org/10.1073/pnas.2422633122); [corrección](https://pubmed.ncbi.nlm.nih.gov/40833419/) | Estudio de IA y aprendizaje de matemáticas en secundaria. | Autonomía, restricciones de ayuda y E4 sin GenAI. | Contexto escolar; distinguir desempeño asistido de aprendizaje sin ayuda. Consultar corrección junto al artículo. |
+| Universidad Autónoma de Chile, [proyecto ABP + IA](https://www.uautonoma.cl/noticias/academica-de-la-facultad-de-ingenieria-en-talca-se-adjudica-fondo-para-innovador-proyecto-educativo-con-inteligencia-artificial/) | Noticia de adjudicación de innovación educativa. | Retroalimentación asistida y ABP. | Adjudicación no equivale a evaluación final ni impacto demostrado. |
+| UAI, [Escuchar para mejorar](https://www.uai.cl/casos-de-uso/escuchar-para-mejorar) | Caso institucional de análisis de evaluaciones docentes con IA. | Síntesis de datos y recomendaciones; categoría B candidata. | No equivale a diagnóstico cognitivo individual o validación de nuestro modelo. |
+
+## Pregunta y diseño de investigación propios
+¿En qué medida una arquitectura de continuidad pedagógica basada en evidencias y potenciada por GenAI mejora la pertinencia, calidad y eficiencia de la selección y adaptación de metodologías activas, preservando la agencia humana?
+
+1. **Eficiencia docente:** ensayo comparativo con/sin GenAI; registrar tiempo total, revisión, costos, calidad y errores; usar los mismos criterios y casos comparables. No anticipar ahorro.
+2. **Calidad pedagógica:** revisión de la cadena resultado → pregunta → evidencia → criterio → decisión → intervención → verificación. Rúbricas aprobadas previamente. Registrar desacuerdos y evidencia insuficiente.
+3. **Adaptación metodológica:** aplicar el juez J10 y documentar alternativas, decisión del profesor y pertinencia de acuerdo con E1/E2. No tratar la clasificación Bloom como regla de selección.
+4. **Aprendizaje independiente:** E4 con transferencia individual sin GenAI cuando corresponda al resultado de aprendizaje; valorar también retención, cobertura, accesibilidad y condiciones de aplicación. No comparar E1/E4 como ganancias si no son instrumentos comparables.
+5. **Replicabilidad:** ensayar en Física, Comunicación y Marketing con instrumentos disciplinares equivalentes en arquitectura, no necesariamente idénticos en contenido. Registrar ajustes, permisos, costos y carga.
+
+## Implicancias para ConectIA
+El ensayo docente pendiente es la prioridad de categoría B; estos antecedentes respaldan el diseño, pero no sustituyen la comparación propia con y sin GenAI. La categoría y admisibilidad deben confirmarse. No afirmar novedad absoluta. Presentar el ciclo como propuesta de integración y documentar su aporte específico frente a JiTT, aula invertida, evaluación formativa, tutoría adaptativa y planificación asistida.
+
+## Continuidad bibliográfica
+Complementa `Biblioteca_Metodologica_V18.md` (estrategias, condiciones, riesgos y evidencias). Las referencias de V19 se verificaron mediante registros accesibles, no mediante una revisión sistemática. En próximas revisiones, conservar autores/año, DOI, tipo de evidencia, contexto, medidas, resultados, limitaciones, componente E1–E4, fuente consultada y fecha. No confundir resultados esperados con resultados observados.
