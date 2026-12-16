@@ -10,3 +10,6 @@ V1.5: informe E1 por las seis preguntas originales de Oratoria, con distribució
 
 ## V1.6
 Caso guiado E1–E4 de Oratoria en laboratorio.html, con las seis preguntas y registros sintéticos de data.js. Marketing permanece como disciplina opcional, no como caso guiado.
+
+## V2.0 · Identidad, experiencia y trascendencia
+Edición editorial: portada revisada y cuatro secciones nuevas. Conserva el laboratorio V1.6 y recursos existentes. Las síntesis asistidas por IA están señaladas. Actualización incremental desde V1.6: reemplazar solo index.html, app.js, style.css y README.md en la raíz de main. No borrar carpetas ni modificar Pages.
